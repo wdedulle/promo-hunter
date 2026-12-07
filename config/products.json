@@ -1,0 +1,30 @@
+{
+  "producten": [
+    "Dash stralende kleuren 30d",
+    "Dash stralende kleuren 50d",
+    "Dash witter dan wit 30d",
+    "Dash witter dan wit 50d",
+    "Dash platinum 30d",
+    "Dash platinum 50d"
+  ],
+  "aliassen": {
+    "Dash Color Frische": "Dash stralende kleuren",
+    "Dash Colour Radiance": "Dash stralende kleuren",
+    "Dash Universal White": "Dash witter dan wit",
+    "Dash Vloeibaar color wasmiddel": "Dash stralende kleuren",
+    "Dash Vloeibaar original wasmiddel": "Dash witter dan wit",
+    "Dash Vloeibaar original wasmiddel bel": "Dash witter dan wit",
+    "Dash Vloeibaar color wasmiddel bel": "Dash stralende kleuren"
+  },
+  "uitsluiten": [
+    "pods",
+    "poeder",
+    "capsules",
+    "sensitive",
+    "vlekverwijderaar",
+    "2in1",
+    "3in1",
+    "4in1",
+    "navulling"
+  ]
+}

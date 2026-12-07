@@ -1,0 +1,116 @@
+[
+  {
+    "naam": "Lidl",
+    "url": "https://www.lidl.be",
+    "search_url": "https://www.lidl.be/q/nl-BE/search?q={q}",
+    "flyer_url": "",
+    "selectors": {},
+    "kind": "browser",
+    "pages": []
+  },
+  {
+    "naam": "Aldi",
+    "url": "https://www.aldi.be",
+    "search_url": "https://www.aldi.be/zoekresultaten.html?query={q}",
+    "flyer_url": "",
+    "selectors": {},
+    "kind": "browser",
+    "pages": []
+  },
+  {
+    "naam": "Delhaize",
+    "url": "https://www.delhaize.be",
+    "search_url": "https://www.delhaize.be/shop/search?text={q}",
+    "flyer_url": "",
+    "selectors": {},
+    "kind": "browser",
+    "pages": []
+  },
+  {
+    "naam": "Carrefour",
+    "url": "https://www.carrefour.be",
+    "search_url": "https://www.carrefour.be/nl/search?q={q}",
+    "flyer_url": "",
+    "selectors": {},
+    "kind": "browser",
+    "pages": []
+  },
+  {
+    "naam": "Albert Heijn",
+    "url": "https://www.ah.be",
+    "search_url": "",
+    "flyer_url": "",
+    "selectors": {},
+    "kind": "ah",
+    "pages": [
+      "https://www.ah.be/producten/merk/dash",
+      "https://www.ah.be/producten/product/wi590071/dash-vloeibaar-color-wasmiddel-bel",
+      "https://www.ah.be/producten/product/wi590070/dash-vloeibaar-original-wasmiddel-bel"
+    ]
+  },
+  {
+    "naam": "Colruyt",
+    "url": "https://www.colruyt.be",
+    "search_url": "",
+    "flyer_url": "",
+    "selectors": {},
+    "kind": "browser",
+    "pages": [
+      "https://www.colruyt.be/nl/producten/13294",
+      "data/saved/colruyt"
+    ],
+    "headed": true,
+    "delay": 5
+  },
+  {
+    "naam": "Okay",
+    "url": "https://www.okay.be",
+    "search_url": "https://www.okay.be/nl/zoeken?search={q}",
+    "flyer_url": "",
+    "selectors": {},
+    "kind": "browser",
+    "pages": []
+  },
+  {
+    "naam": "Alvo",
+    "url": "https://www.alvo.be",
+    "search_url": "",
+    "flyer_url": "",
+    "selectors": {},
+    "kind": "browser",
+    "pages": [
+      "https://www.alvo.be/promoties"
+    ]
+  },
+  {
+    "naam": "Jumbo",
+    "url": "https://www.jumbo.com",
+    "search_url": "https://www.jumbo.com/zoeken/?searchTerms={q}",
+    "flyer_url": "",
+    "selectors": {},
+    "kind": "browser",
+    "pages": []
+  },
+  {
+    "naam": "Spar",
+    "url": "https://www.spar.be",
+    "search_url": "",
+    "flyer_url": "",
+    "selectors": {},
+    "kind": "browser",
+    "pages": [
+      "https://www.spar.be/promoties"
+    ]
+  },
+  {
+    "naam": "Spegelaere",
+    "url": "https://www.spegelaere.be",
+    "search_url": "",
+    "flyer_url": "https://www.spegelaere.be/promoties",
+    "selectors": {},
+    "kind": "browser",
+    "pages": [
+      "https://www.spegelaere.be/promoties"
+    ]
+  }
+]

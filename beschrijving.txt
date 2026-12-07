@@ -1,0 +1,82 @@
+Promo's zoeken van een product bij verschillende warenhuizen.
+Bekijk verschillende type promo's, herken ze en reken uit naar eenheidsprijs.
+Bepaal vanaf welke hoeveelheid de beste eenheidsprijs je hebt tussen verschillende warenhuizen.
+
+Producten kunnen via tekst, aparte afbeelding of in een promo pdf herkend worden.
+
+Herkenning kan via ML gebeuren.
+
+Iedere warenhuis heeft zijn eigen website en eigen manier om producten weer te geven.
+Zoeken in een website of pdf promo boekje.
+
+ML kan daar een meerwaarde zijn of scraping incl. pdf lezer.
+
+Het zoeken van producten bij verschillende warenhuizen moet manueel gestart worden.
+Een promo en prijsanalyse wordt uitgevoerd nadat alle nodige informatie is verzameld. 
+
+
+Bijzonderheden in beschrijving van het product en afbeelding. Soms wijkt die af van de officiële benaming.
+
+CASE
+----
+Producten:
+Dash stralende kleuren 30d
+Dash stralende kleuren 50d
+Dash witter dan wit 30d
+Dash witter dan wit 50d
+
+Warenhuizen:
+Lidl
+Aldi
+Delhaize
+Carrefour
+Albert Hein
+Colruyt
+Okay
+Alvo
+Jumbo
+Spar
+Spegelaere
+
+
+DOMEIN Model
+------------
+Product: 
+* naam
+* eenheidsprijs 
+* afbeelding
+* type promo
+* eenheidsprijs met promo
+
+Warenhuis: 
+* naam
+* url
+
+Technologie
+-----------
+Python 3.14
+Threading - parallel processing
+Scikit-learn: Machine Learning
+Keras: Machine Learning
+TensorFLow: Machine Learning
+pypi:  Python Package Index 
+Scrapy: web scraping
+Cookiecutter: Project creation
+
+Promo Hunter-project. Het zoeken bij de 11 warenhuizen werkt nog niet: de selectors per site zijn niet ingevuld. Je bericht eindigde midden in een zin ("...en lever de"), dus ik ben ervan uitgegaan dat je de code als project wilde.
+
+Wat het doet
+
+Promo's herkennen en doorrekenen: 1+1 gratis, 2+1, 2e aan halve prijs, 3 voor 2, 3 voor €25, -25% en -€2 korting. Elke promo kan de totaalprijs voor n verpakkingen berekenen.
+Producten herkennen met ML: scikit-learn vergelijkt productnamen op tekstovereenkomst, dus afwijkende benamingen en woordvolgorde zijn geen probleem. Alternatieve namen zet je in config/products.json (Dash staat al in de catalogus). De hoeveelheid is een harde voorwaarde, zodat 30d en 50d niet door elkaar lopen.
+Zoeken in websites en folders: een websitescraper op basis van Scrapy-selectors en een PDF-lezer voor promofolders. Elke winkel krijgt zijn eigen search_url, selectors en/of flyer_url in config/stores.json.
+Parallel en manueel: promo-hunter collect zoekt per warenhuis in een eigen thread, en een kapotte site stopt de rest niet. promo-hunter analyze doet de prijsanalyse pas daarna.
+Analyse met pandas: per product de eenheidsprijs (€ per wasbeurt) per hoeveelheid, en het omslagpunt waarbij een ander warenhuis goedkoper wordt. In de demo wint Colruyt bij 1 stuk en Delhaize (1+1 gratis) vanaf 2.
+Overig: demo genereert voorbeeldprijzen om de analyse te zien. Die prijzen zijn verzonnen, geen echte data. Beeldherkenning met Keras/TensorFlow staat als optionele module in image_match.py, maar is niet getest.
+
+Wat nog moet
+
+De selectors per winkel moet je zelf invullen, want elke site heeft eigen HTML. Veel sites laden producten via JavaScript. Dan heb je hun interne JSON-API of een headless browser nodig. Winkels zonder selectors of folder worden met een waarschuwing overgeslagen. config/stores.example.json toont het formaat.
+De URL's in stores.json heb ik niet geverifieerd.
+Ik testte op Python 3.12; het project vereist 3.11 of hoger, dus 3.14 zou moeten werken.
+Cookiecutter heb ik niet gebruikt. De mapstructuur is met de hand gemaakt (src/, tests/, config/).

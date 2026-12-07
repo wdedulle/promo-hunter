@@ -1,0 +1,16 @@
+[
+  {
+    "naam": "VoorbeeldWinkel",
+    "url": "https://www.voorbeeld.be",
+    "search_url": "https://www.voorbeeld.be/zoeken?q={q}",
+    "flyer_url": "data/folders/voorbeeld.pdf",
+    "selectors": {
+      "item": "div.product-card",
+      "titel": ".product-title",
+      "prijs": ".price",
+      "promo": ".promo-badge",
+      "afbeelding": "img",
+      "link": "a"
+    }
+  }
+]

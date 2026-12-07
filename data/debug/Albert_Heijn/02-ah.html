@@ -1,0 +1,60 @@
+<!DOCTYPE html><html lang="nl"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Toegang geblokkeerd | Albert Heijn</title>
+<style>
+@font-face{font-family:Hamburg;src:url(https://static.ah.nl/ah-static/pantry/fonts/ah/hamburg-serial-regular.woff2);font-display:swap}
+@font-face{font-family:Hamburg;src:url(https://static.ah.nl/ah-static/pantry/fonts/ah/hamburg-serial-bold.woff2);font-weight:700;font-display:swap}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;display:flex;flex-direction:column;background:#f5f7f8;color:#1a1a1a;font:16px/1.5 Hamburg,"Segoe UI",Arial,sans-serif}
+header{background:#fff;border-bottom:1px solid #e6e9ed;padding:12px 24px}
+header div{max-width:960px;margin:auto;display:flex;align-items:center;gap:12px;font-size:18px;font-weight:700}
+main{flex:1;width:100%;max-width:720px;margin:auto;padding:40px 16px 64px}
+.banner{padding:32px;border-radius:24px;background:linear-gradient(#3cc0eb,#00ade6);color:#fff}
+h1{margin:0 0 12px;font-size:32px;line-height:1.15}
+.banner p{margin:0;font-size:18px}
+.card{margin-top:16px;padding:24px 32px;border-radius:16px;background:#fff;box-shadow:0 1px 3px #0001}
+h2{margin:0 0 8px;font-size:20px}
+.card p{margin:0 0 12px}
+.card p:last-child{margin:0}
+.reference{margin:16px 0;padding:16px 20px;border-radius:16px;background:#e5f6fc;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px}
+.label{display:block;font-size:14px;color:#5c6670}
+code{color:#007ea8;font-size:clamp(13px,3.8vw,18px);font-weight:700;word-break:break-all;user-select:all}
+button{padding:8px 20px;border:0;border-radius:99px;background:#00ade6;color:#fff;font:inherit;font-weight:700;cursor:pointer}
+button:hover{background:#007ea8}
+footer{padding:16px;text-align:center;font-size:14px;color:#5c6670}
+@media(max-width:480px){.banner,.card{padding:24px 20px}h1{font-size:26px}}
+</style>
+</head>
+<body>
+<header><div>
+<svg viewBox="0 0 24 24" width="40" height="40" role="img" aria-label="Albert Heijn logo">
+<path fill="#00ade6" d="M23.22 11.47 17.7 1.17a2.17 2.17 0 0 0-2.98-.9L4.62 5.93A2.3 2.3 0 0 0 3.55 7.3L.84 16.73a2.14 2.14 0 0 0 1.42 2.64l15.92 4.54a2.1 2.1 0 0 0 2.6-1.44l2.63-9.26c.17-.55.08-1.22-.2-1.74"></path>
+<path fill="#fff" fill-rule="evenodd" d="M13.38 6.04v4.28l.2-.3c.84-1.2 1.66-2.32 3.1-2.32a2.64 2.64 0 0 1 2.64 2.63v7.7h-1.93l-.01-7.29c0-1-.8-1-.82-1-.65 0-1.85 1.63-3.18 3.44v4.85h-1.95V15.8s-1.29 2.24-3.22 2.25c-2.19 0-2.93-1.5-2.94-5.08 0-3.42.49-5.25 2.83-5.25 1.79 0 3.32 2.58 3.32 2.58V8.66zm-5.25 3.7c-.9 0-.97.94-.97 3.21s.13 3.16.97 3.16c1.14 0 2.95-2.9 2.95-2.9s-1.8-3.47-2.95-3.47"></path>
+</svg>
+<span>Albert Heijn</span>
+</div></header>
+<main>
+<section class="banner">
+<h1>Oeps, je verzoek is geblokkeerd</h1>
+<p>Om onze website en klanten te beschermen, is je verzoek door onze beveiliging tegengehouden.</p>
+</section>
+<section class="card">
+<h2>Wat kun je doen?</h2>
+<p>Probeer het over een paar minuten opnieuw. Gebruik je een VPN, proxy of browserextensie? Schakel die dan tijdelijk uit en probeer het nog een keer.</p>
+<div class="reference">
+<div><span class="label">Referentienummer</span><code id="ref">0.2e8f1002.1796652009.25ddede</code></div>
+<button id="copy">Kopieer</button>
+</div>
+<p>Denk je dat dit niet klopt? Neem contact op met onze klantenservice en stuur een schermafbeelding of het referentienummer mee. Zo kunnen we uitzoeken wat er is gebeurd.</p>
+<p>Je bereikt onze klantenservice via <strong>ah.nl/klantenservice</strong> of via de Albert Heijn app.</p>
+</section>
+</main>
+<footer>© Albert Heijn</footer>
+<script>
+const b=document.getElementById("copy");
+if(navigator.clipboard){b.hidden=false;b.onclick=()=>navigator.clipboard.writeText(document.getElementById("ref").textContent.trim()).then(()=>{b.textContent="Gekopieerd";setTimeout(()=>b.textContent="Kopieer",2000)})}
+</script>
+
+</body></html>

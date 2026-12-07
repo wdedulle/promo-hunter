@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "promo-hunter"
+version = "0.1.0"
+description = "Zoek promo's per warenhuis, reken om naar eenheidsprijs en vind de beste koop per hoeveelheid."
+requires-python = ">=3.11"
+dependencies = ["numpy", "pandas", "scikit-learn", "scrapy", "pypdf"]
+
+[project.optional-dependencies]
+image = ["tensorflow", "keras"]
+browser = ["playwright"]
+ocr = ["rapidocr", "onnxruntime", "pypdfium2", "pillow"]
+dev = ["pytest"]
+
+[project.scripts]
+promo-hunter = "promo_hunter.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
